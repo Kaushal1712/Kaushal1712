@@ -2,35 +2,36 @@
 <h1 align="center">Hi, I'm Kaushal Pokarne 👋</h1>
 
 <h3 align="center">
-Software Engineering · Generative AI · Machine Learning
+Software Engineering • Generative AI • Machine Learning
 </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kaushalpokarne/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:kaushalpokarne1712@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Kaushal1712&style=flat-square&color=blue&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=Kaushal1712&style=for-the-badge&color=blue&label=Profile+Views" />
 </p>
 
 ## 👨‍💻 About Me
 
-I'm a final-year Computer Engineering student passionate about building intelligent, reliable, and practical software systems.
+Final-year Computer Engineering student passionate about building intelligent, reliable, and practical software systems.
 
 - 🎓 B.E. Computer Engineering | CGPA: **9.38/10**
-- 💼 Former AI/ML Intern at **Celebal Technologies**
-- 🚀 Currently exploring **Agentic AI, LLM Engineering & Advanced RAG**
-- 💻 Strengthening problem-solving skills through **DSA & Competitive Programming**
-- 🏆 NPTEL Programming in Java — **Top 2%** | Python for Data Science — **Top 1%**
+- 💼 AI/ML Internship at **Celebal Technologies**
+- 🤖 Currently exploring **Agentic AI & LLM Engineering**
+- 💻 Strengthening **Data Structures, Algorithms & Competitive Programming**
 
-## 🛠️ Technical Stack
+## 🛠️ Tech Stack
 
-**Languages**
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java&theme=dark" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,java&theme=dark" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
+</p>
 
 **AI, Machine Learning & Generative AI**
 
@@ -46,53 +47,60 @@ I'm a final-year Computer Engineering student passionate about building intellig
   <img src="https://img.shields.io/badge/RAG-6366F1?style=flat-square" />
 </p>
 
-**Frameworks, Databases & Developer Tools**
+**Frameworks & Databases**
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,postgres,sqlite,redis,docker,git,github,vscode&theme=dark&perline=10" />
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,postgres,sqlite,redis&theme=dark" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
 
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+**Developer Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" />
+</p>
 
 ## 🚀 Featured Projects
 
-### [EduVision RAG — Video Teaching Assistant](https://github.com/Kaushal1712/EduVision-RAG)
+### 🎥 EduVision RAG — Video Teaching Assistant
 
-An intelligent video-based learning assistant that answers questions from educational content using semantic retrieval and timestamp-grounded responses.
+An intelligent video-based learning assistant that leverages Retrieval-Augmented Generation to deliver contextual answers from educational videos.
 
-- Indexed and processed **18 educational videos**.
-- Supports contextual follow-up questions, source attribution and direct timestamp navigation.
+- Processed and indexed **18 educational videos** using timestamped transcripts and semantic embeddings.
+- Supports contextual follow-up questions, source attribution, and direct navigation to relevant video timestamps.
 
-`Python` `Whisper` `BGE-M3` `ChromaDB` `OpenAI` `FFmpeg` `Streamlit`
+**Stack:** `Python` `Whisper` `BGE-M3` `ChromaDB` `OpenAI` `FFmpeg` `Streamlit`
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/Kaushal1712/EduVision-RAG)
+[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/EduVision-RAG)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://eduvision-rag.streamlit.app)
 
-### IntelliStudy AI — Smart Study Platform
+### 📚 IntelliStudy AI — Smart Study Platform
 
-A multi-document RAG application designed for document-grounded learning, intelligent question answering and personalized study workflows.
+A multi-document RAG platform designed for document-grounded learning and personalized study workflows.
 
-- Supports multi-PDF workspaces, summaries, quizzes and concept explanations.
-- Provides dynamic semantic retrieval with source citations.
+- Supports multi-PDF workspaces, intelligent Q&A, summaries, quizzes, and concept explanations.
+- Implements dynamic semantic retrieval and source citations for contextual responses.
 
-`Python` `LangChain` `ChromaDB` `OpenAI` `Streamlit`
+**Stack:** `Python` `LangChain` `ChromaDB` `OpenAI` `Streamlit`
 
-### [Revora — Used-Car Price Estimator](https://github.com/Kaushal1712/Revora)
+### 🚗 Revora — Used-Car Price Estimator
 
 An end-to-end machine learning application for estimating used-car prices in the Indian automotive market.
 
-- Implements gradient boosting-based price prediction, vehicle comparisons and market insights.
-- Integrates a FastAPI backend with Redis caching and user authentication.
+- Uses HistGradientBoostingRegressor for price prediction, vehicle comparisons, and market insights.
+- Integrates a FastAPI backend with Redis caching, user authentication, and Docker containerization.
 
-`Python` `Scikit-learn` `FastAPI` `Redis` `SQLite` `Docker` `Streamlit`
+**Stack:** `Python` `Scikit-learn` `FastAPI` `Streamlit` `Redis` `SQLite` `Docker`
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github)](https://github.com/Kaushal1712/Revora)
+[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal1712/Revora)
 
-### Sentinel — Digital Footprint Intelligence
+### 🛡️ Sentinel — Digital Footprint Intelligence
 
-A digital footprint intelligence project focused on analyzing publicly available digital exposure and presenting actionable risk insights.
+A digital footprint intelligence project focused on analyzing publicly available digital exposure, identifying potential risks, and presenting actionable insights.
 
-`Digital Footprint Analysis` `Risk Assessment` `Software Engineering`
+**Focus:** `Digital Footprint Analysis` `Risk Assessment` `Software Engineering`
 
-> In Development
+![Status](https://img.shields.io/badge/Status-In_Development-EAB308?style=flat-square)
 
 ## 💻 Coding Profiles
 
