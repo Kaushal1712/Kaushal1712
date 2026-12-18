@@ -124,7 +124,7 @@ A multi-PDF learning assistant featuring six study modes, context-aware follow-u
 
 <p align="center">
   <img width="65%"
-    src="https://streak-stats.demolab.com?user=Kaushal1712&theme=tokyonight&hide_border=true&v=2"
+    src="https://streak-stats.demolab.com?user=Kaushal1712&theme=tokyonight&hide_border=true&hide_longest_streak=true"
     alt="GitHub Contribution Streak" />
 </p>
 
